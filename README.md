@@ -1,6 +1,6 @@
 # Olá, eu sou a Ana Carolina de Souza! 👋
 
-Atuo como **Analista de Suporte Sênior** com mais de 5 anos de experiência e estou em transição de carreira para **Engenharia de Dados**. 
+Atuo como **Líder Técnica** de suporte em sistema ERP com 6 anos de experiência e estou em transição de carreira para **Engenharia de Dados**. 
 
 Com uma base prática consolidada em SQL, modelagem de banco de dados e observabilidade com Grafana, hoje foco meus estudos na automação e construção de pipelines de dados eficientes utilizando Python.
 
